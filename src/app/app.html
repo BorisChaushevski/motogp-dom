@@ -1,0 +1,15 @@
+<header> 
+  <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Moto_Gp_logo.svg/2560px-Moto_Gp_logo.svg.png">
+</header>
+
+<div class="mainpozadina">
+  <!--<app-vozac class="tekstche" [motordzija]="prvVozac"></app-vozac> [] tip na zagradi se za vnesuvanje na vrednost vo promenliva primer kako ovde "ime" -->
+  <!-- <app-vozac [motordzija]="vtorVozac" (click)="soul()"></app-vozac>
+  <app-vozac [motordzija]="tretVozac"></app-vozac>
+  <app-vozac [motordzija]="cetvrtVozac"></app-vozac> -->
+  <div class="shema">
+  <app-vozac class="shema" *ngFor="let moto of shoferi; index as i"[motordzija]="moto" (click)="soul()" [index]="i+1" ></app-vozac>
+  </div>
+  
+</div>
+<footer>Footer za proektot 2025</footer>

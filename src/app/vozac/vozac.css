@@ -1,0 +1,25 @@
+.slika{
+  width: 230px;
+  height: 230px;
+  object-fit: cover;     
+  object-position: center;
+  border-radius: 50%;    
+}
+.vozackarta {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  width: 250px;
+      font-family: Arial, Helvetica, sans-serif;
+background: #a0a5b0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.vozackarta:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    background: #a0a5b0;
+    background: linear-gradient(to bottom right,    #a0a5b0, #f5f5f5);
+
+}
+button{}
